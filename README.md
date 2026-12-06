@@ -1,4 +1,3 @@
-@"
 # Coffee Shop Management System
 
 A Laravel web application with a Filament admin panel for managing coffee shop products, store branches, site settings, and customer contact messages.
