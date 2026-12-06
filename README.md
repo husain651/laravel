@@ -21,7 +21,7 @@ A Laravel web application with a Filament admin panel for managing coffee shop p
 
 1. **Clone the repository:**
    ``````bash
-   git clone https://github.com
+   git clone https://github.com/husain651/laravel
    cd laravel
    ``````
 
@@ -46,5 +46,3 @@ A Laravel web application with a Filament admin panel for managing coffee shop p
 5. **Run the application:**
    ``````bash
    php artisan serve
-   ``````
-"@ | Out-File -FilePath README.md -Encoding utf8
